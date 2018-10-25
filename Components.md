@@ -1,1 +1,7 @@
-nat
+- 3 LED's
+- 3 buttons
+- Protoboard
+- Arduino UNO
+- Jumpers
+- Resistors
+- Display 
