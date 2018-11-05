@@ -1,4 +1,4 @@
-# Welcome to the KitQuiz wiki!
+### Welcome to the KitQuiz wiki!
 
 
 ![](https://github.com/saramgc/KitQuiz/blob/master/finalproto.jpg)
